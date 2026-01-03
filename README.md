@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Kudrekaru Harshitha 
+🎓 Java | 🐍 Python | 🧮 SQL | 📊 Power BI  
 
-<!--
-**kudrekaruHarshitha/KudrekaruHarshitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💡 About Me
+- Student of Mohan Babu University (B.tech CSE(AIML)).
+-  I'm a Computer Science student passionate about DSA and Java.  
+- Skilled in data cleaning, visualization, and reporting  
+-  Actively solving DSA problems on LeetCode/HackerRank , mastering Java & SQL. 
 
-Here are some ideas to get you started:
+## 🧠 Skills
+- **Languages:**  Java, Python, SQL  
+- **Tools:** Power BI, Excel, VS Code ,Jypiter NoteBook ,Anaconda Navigater  
+- **Soft Skills:** Problem-Solving , Teamwork , Adaptability & Time Management  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Projects
+- **Learning Management System:** Built the Learning Management System in Hackathon 
+  
+## 📫 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/harshitha-k-91667b31b/) 
+- [GitHub](https://github.com/kudrekaruHarshitha) 
+- [Email](mailto:khrsptr27@gmail.com)
+
+⭐️ *Feel free to explore my repositories and contribute!*
